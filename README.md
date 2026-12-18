@@ -1,2 +1,3 @@
 # agile-1
-min
+mini project
+
